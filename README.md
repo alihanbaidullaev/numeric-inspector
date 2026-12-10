@@ -60,7 +60,7 @@ For the math part:
 - `div_rem` (`125 % 8`): expected `5`, got `5`
 - `result_signed` (`-37 + 8`): expected `-29`, got `-29`
 
-![SASM Debugger](docs/screenshots/debugger_results.png)
+![SASM Debugger](docs/screenshots/Screenshot%202026-12-10%20102447.png)
 
 ---
 
